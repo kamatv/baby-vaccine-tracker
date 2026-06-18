@@ -1,0 +1,8 @@
+{
+  "babyInfo": [
+    { "id": "1", "name": "Liam", "ageMonths": 6 }
+  ],
+  "vaccineData": [
+    { "id": "1", "vaccineName": "BCG", "status": "Completed" }
+  ]
+}
